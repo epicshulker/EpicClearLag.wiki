@@ -60,8 +60,8 @@ Command | Description | Permission
 </div></div>
 <hr data-start="2082" data-end="2085">
 <h2 data-start="2087" data-end="2122">⚙ Configuration (<code data-start="2107" data-end="2119">config.yml</code>)</h2>
-<pre class="overflow-visible!" data-start="2124" data-end="2499"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"><span class="" data-state="closed"></span></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-yaml"><span><span><span class="hljs-comment"># Time between automatic clears (in seconds)</span></span><span>
-</span><span><span class="hljs-attr">clear-interval:</span></span><span> </span><span><span class="hljs-number">300</span></span><span>
+<pre class="overflow-visible!" data-start="2124" data-end="2499"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"><span class="" data-state="closed"></span></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-yaml"><span><span><span class="hljs-comment"># Time between automatic clears (in minutes)</span></span><span>
+</span><span><span class="hljs-attr">clear-interval:</span></span><span> </span><span><span class="hljs-number">5</span></span><span>
 
 </span><span><span class="hljs-comment"># Show warning before clearing</span></span><span>
 </span><span><span class="hljs-attr">warning-enabled:</span></span><span> </span><span><span class="hljs-literal">true</span></span><span>
